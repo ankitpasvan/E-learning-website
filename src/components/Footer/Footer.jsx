@@ -14,7 +14,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-14 md:gap-4">
           {/* first section */}
           <div className="space-y-4 max-w-[300px]">
-            <h1 className="text-2xl font-bold">The Coding Journey</h1>
+            <h1 className="text-2xl font-bold">Zentrixiya-Learning-Hub</h1>
             <p className="text-dark2">
               TCJ is a platform dedicated to empowering aspiring developers.
               From beginner tutorials to advanced programming concepts, we
@@ -32,13 +32,13 @@ const Footer = () => {
                     Web Development
                   </li>
                   <li className="cursor-pointer hover:text-secondary duration-200">
-                    Software Development
+                    Data Science
                   </li>
                   <li className="cursor-pointer hover:text-secondary duration-200">
-                    Apps Development
+                    Machine Learning
                   </li>
                   <li className="cursor-pointer hover:text-secondary duration-200">
-                    E-learning
+                    Blockchain
                   </li>
                 </ul>
               </div>
@@ -51,7 +51,7 @@ const Footer = () => {
                     Home
                   </li>
                   <li className="cursor-pointer hover:text-secondary duration-200">
-                    Services
+                   courses
                   </li>
                   <li className="cursor-pointer hover:text-secondary duration-200">
                     About
@@ -65,7 +65,7 @@ const Footer = () => {
           </div>
           {/* third section */}
           <div className="space-y-4 max-w-[300px]">
-            <h1 className="text-2xl font-bold">Get In Touch</h1>
+            <h1 className="text-2xl font-bold">Get In Touch</h1> 
             <div className="flex items-center">
               <input
                 type="text"

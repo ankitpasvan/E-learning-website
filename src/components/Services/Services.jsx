@@ -10,42 +10,42 @@ import { motion } from "framer-motion";
 const ServicesData = [
   {
     id: 1,
-    title: "Web Development",
+    title: "Web-Development Course",
     link: "#",
     icon: <TbWorldWww />,
     delay: 0.2,
   },
   {
     id: 2,
-    title: "Mobile development",
+    title: "Mobile-development Course",
     link: "#",
     icon: <CiMobile3 />,
     delay: 0.3,
   },
   {
     id: 3,
-    title: "Software development",
+    title: "Machine-learning Course",
     link: "#",
     icon: <RiComputerLine />,
     delay: 0.4,
   },
   {
     id: 4,
-    title: "Satisfied clients",
+    title: "Data-Science Course",
     link: "#",
     icon: <IoMdHappy />,
     delay: 0.5,
   },
   {
     id: 5,
-    title: "SEO optimization",
+    title: "Block-chain Course",
     link: "#",
     icon: <IoPulseOutline />,
     delay: 0.6,
   },
   {
     id: 6,
-    title: "24/7 support",
+    title: "Data Analysis Course",
     link: "#",
     icon: <BiSupport />,
     delay: 0.7,
@@ -74,7 +74,7 @@ const Services = () => {
     <section className="bg-white">
       <div className="container pb-14 pt-16">
         <h1 className="text-4xl font-bold text-left pb-10">
-          Services we provide
+          Courses we provide
         </h1>
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-8">
           {ServicesData.map((service) => (
